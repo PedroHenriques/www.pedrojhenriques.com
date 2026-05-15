@@ -17,6 +17,6 @@ I love all aspects of programming and I'm always searching for the next challeng
 	- JavaScript (browser and NodeJS)</byline>
 
 <span class='sub_title'>Selected Projects:</span>
-	<byline>- <b class='blue'>Browser Game Collection</b> (<a href='http://www.pedrojhenriques.com/games' target='_blank'>www.pedrojhenriques.com/games</a>): A collection of games you can play directly on your browser, with more under development.</byline>
+	<byline>- <b class='blue'>Browser Game Collection</b> (<a href='https://www.pedrojhenriques.com/games' target='_blank'>www.pedrojhenriques.com/games</a>): A collection of games you can play directly on your browser, with more under development.</byline>
 
 You can find links with more information about myself and my work at the bottom of the page.<goto narrator_box>

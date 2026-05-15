@@ -17,6 +17,6 @@ Eu adoro todos os aspectos de programação e estou sempre à procura do próxim
 	- JavaScript (browser e NodeJS)</byline>
 
 <span class='sub_title'>Projectos Seleccionados:</span>
-	<byline>- <b class='blue'>Colecção de Jogos de Browser</b> (<a href='http://www.pedrojhenriques.com/games' target='_blank'>www.pedrojhenriques.com/games</a>): Uma colecção de jogos que pode jogar directamente no seu browser, com mais em desenvolvimento.</byline>
+	<byline>- <b class='blue'>Colecção de Jogos de Browser</b> (<a href='https://www.pedrojhenriques.com/games' target='_blank'>www.pedrojhenriques.com/games</a>): Uma colecção de jogos que pode jogar directamente no seu browser, com mais em desenvolvimento.</byline>
 
 Pode encontrar links, com mais informação sobre mim e o meu trabalho, no fundo da página.<goto narrator_box>

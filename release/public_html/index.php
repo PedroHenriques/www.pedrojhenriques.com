@@ -44,7 +44,7 @@ if ($with_content) {
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
     <meta name="description" content=<?php echo($json_a["description"][$lang]); ?> />
     <meta name="keywords" content=<?php echo($json_a["keywords"][$lang]); ?> />
-	<meta name="author" content="http://www.pedrojhenriques.com">
+	<meta name="author" content="https://www.pedrojhenriques.com">
 	<meta name="copyright" content=<?php echo($json_a["copyright"][$lang]); ?> />
 
     <title><?php echo($json_a["title"][$lang]); ?></title>

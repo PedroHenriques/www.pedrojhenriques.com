@@ -103,7 +103,7 @@ Hope you enjoyed it as much as I enjoyed making it.
 - All the code used on this website was built by me from scratch, without the use of any libraries, frameworks or other third party code.
 
 <span class='sub_title'>Acknowledgements:</span>
-- CSS and Javascript text color coding based on <a href='http://www.sublimetext.com' target='_blank'>sublime text</a>'s "Monokai Bright" color scheme.
+- CSS and Javascript text color coding based on <a href='https://www.sublimetext.com' target='_blank'>sublime text</a>'s "Monokai Bright" color scheme.
 
 
 Feel free to expand and collapse the text boxes as you see fit! :)
