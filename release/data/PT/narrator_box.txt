@@ -103,7 +103,7 @@ Espero que tenha gostado tanto como eu gostei de o fazer.
 - Todo o código usado neste site foi construído por mim de raiz, sem recorrer a libraries, frameworks ou qualquer código feito por outros.
 
 <span class='sub_title'>Reconhecimentos:</span>
-- A cor do texto CSS e JavaScript é baseado no tema de cores "Monokai Bright" do programa <a href='http://www.sublimetext.com' target='_blank'>sublime text</a>.
+- A cor do texto CSS e JavaScript é baseado no tema de cores "Monokai Bright" do programa <a href='https://www.sublimetext.com' target='_blank'>sublime text</a>.
 
 
 Esteja à vontade para expandir e colapsar as caixas de texto! :)
