@@ -1,55 +1,38 @@
 {
-	"title" :
-	{
-		"EN" : "Pedro Henriques | Web and Desktop Programming",
-		"PT" : "Pedro Henriques | Programação Web e de Desktop"
+	"title": {
+		"EN": "Pedro Henriques | IT Services",
+		"PT": "Pedro Henriques | Serviços de TI"
 	},
-
-	"copyright" :
-	{
-		"PT" : "Copyright 2016 - Pedro Henriques. Todos os direitos reservados.",
-		"EN" : "Copyright 2016 - Pedro Henriques. All rights reserved."
+	"copyright": {
+		"PT": "Copyright 2026 - Pedro Henriques. Todos os direitos reservados.",
+		"EN": "Copyright 2026 - Pedro Henriques. All rights reserved."
 	},
-
-	"description" :
-	{
-		"EN" : "Web and Desktop Programing Services",
-		"PT" : "Serviços de Programação Web e Desktop"
+	"description": {
+		"EN": "IT Services",
+		"PT": "Serviços de TI"
 	},
-
-	"keywords" :
-	{
-		"EN" : "web development, programming, php, ruby on rails, javascript, c++, c#, ruby, self building website",
-		"PT" : "web development, programming, php, ruby on rails, javascript, c++, c#, ruby, self building website"
+	"keywords": {
+		"EN": "IT services, web development, programming, golang, c#, nodejs, javascript, cicd, ai, self building website",
+		"PT": "IT services, web development, programming, golang, c#, nodejs, javascript, cicd, ai, self building website"
 	},
-
-	"speeds" :
-	{
-		"EN" : "Speeds:",
-		"PT" : "Velocidades:"
+	"speeds": {
+		"EN": "Speeds:",
+		"PT": "Velocidades:"
 	},
-
-	"pause" :
-	{
-		"EN" : "Pause",
-		"PT" : "Pausar"
+	"pause": {
+		"EN": "Pause",
+		"PT": "Pausar"
 	},
-
-	"resume" :
-	{
-		"EN" : "Resume",
-		"PT" : "Continuar"
+	"resume": {
+		"EN": "Resume",
+		"PT": "Continuar"
 	},
-
-	"skip" :
-	{
-		"EN" : "Skip",
-		"PT" : "Fim"
+	"skip": {
+		"EN": "Skip",
+		"PT": "Fim"
 	},
-
-	"source_code" :
-	{
-		"EN" : "Source Code",
-		"PT" : "Código"
+	"source_code": {
+		"EN": "Source Code",
+		"PT": "Código"
 	}
 }
