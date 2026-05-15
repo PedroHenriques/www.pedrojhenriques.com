@@ -1,6 +1,6 @@
-Hello! My name is Pedro Henriques. I'm a programmer.
+Hello! My name is Pedro Henriques. I'm an IT professional.
 
-I build dynamic websites and desktop applications.
+I build tools, platforms, dynamic websites and desktop applications.
 
 As a showcase of my skills let me build this website...in front of you.
 
